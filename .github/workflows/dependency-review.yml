@@ -19,4 +19,4 @@ jobs:
           persist-credentials: false
 
       - name: 'Dependency Review'
-        uses: actions/dependency-review-action@57a3d46a7be2c2e259fa3284ffc501296337f2ac
+        uses: actions/dependency-review-action@d97f3e68362906bfaac5f3aae155655d0ee17f4b
